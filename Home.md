@@ -13,6 +13,10 @@ Skompilowane moduły jądra znajdują się w ścieżce /lib/modules/4.9.41-v7+/k
 
 Aby korzystać z funkcji innego modułu w swoim module należy oprócz EXPORT_SYMBOL_GPL przy kompilacji w Makefile'u dodać KBUILD_EXTRA_SYMBOLS := /home/vilhelm/foo/Module.symvers Więcej: https://stackoverflow.com/questions/16360689/invalid-parameters-error-when-trying-to-insert-module-that-accesses-exported-s
 
+Ustawianie strefy czasowej i daty w RPi:
+https://atinkerersblog.wordpress.com/2014/01/15/updating-the-system-time-on-a-raspberry-pi/
+
+
 Tutorial do tworzenia maszyny wirtualnej Raspberry Pi przy pomocy emulatora qemu: https://azeria-labs.com/emulate-raspberry-pi-with-qemu/
 
 Połączenie przez ssh: -przy starcie qemu -redir tcp:2222::22 -przy połączeniu: ssh -p 2222 pi@localhost
