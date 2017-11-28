@@ -22,3 +22,6 @@ Tutorial do tworzenia maszyny wirtualnej Raspberry Pi przy pomocy emulatora qemu
 Połączenie przez ssh: -przy starcie qemu -redir tcp:2222::22 -przy połączeniu: ssh -p 2222 pi@localhost
 
 Aby zapewnić połączenie RPi z Internetem: https://raspberrypi.stackexchange.com/questions/12578/virtual-raspbian-on-qemu-unable-to-connect-to-the-internet
+
+Aby łączyć się za pomoca ssh bez wpisywania hasła musimy wygenerować klucz przy pomocy `ssh-keygen -t rsa -C user@pi` i skopiować go na rpi. Szczegóły: https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md
+
