@@ -1,6 +1,6 @@
 
 Dodanie plików nagłówkowych jądra na: apt install linux-headers lub apt-get install raspberrypi-kernel-headers
-Jeśli w katalogu lib/modules/<WERSJA_JĄDRA> nie ,a katalgou build to kopiujemy go z katalogu z poprzedniej wersji.
+Jeśli w katalogu lib/modules/<WERSJA_JĄDRA> nie ma katalgou build to kopiujemy go z katalogu z poprzedniej wersji.
 
 Kompilacja overlaya do device-tree: https://www.raspberrypi.org/documentation/configuration/device-tree.md
 
