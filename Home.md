@@ -24,3 +24,5 @@ Aby zapewnić połączenie RPi z Internetem: https://raspberrypi.stackexchange.c
 
 Aby łączyć się za pomoca ssh bez wpisywania hasła musimy wygenerować klucz przy pomocy `ssh-keygen -t rsa -C user@pi` i skopiować go na rpi. Szczegóły: https://www.raspberrypi.org/documentation/remote-access/ssh/passwordless.md
 
+Aby łatwo debugować i wyizolować problem błędnie działającego sterownika można zakomentować funkcje modułu w strukturze 
+file operations.
