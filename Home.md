@@ -27,5 +27,5 @@ Aby łączyć się za pomoca ssh bez wpisywania hasła musimy wygenerować klucz
 Aby łatwo debugować i wyizolować problem błędnie działającego sterownika można zakomentować funkcje modułu w strukturze 
 file operations.
 
-Robienie branchy w projekcie nan gothub'ie:
+Robienie branchy w projekcie nan github'ie:
 https://git-scm.com/book/pl/v1/Ga%C5%82%C4%99zie-Gita-Czym-jest-ga%C5%82%C4%85%C5%BA
