@@ -37,10 +37,7 @@ wpisujemy na raspberry:
 więcej: https://www.raspberrypi.org/forums/viewtopic.php?t=15814
 
 Generowanie klucza ssh:
-
 `ssh-keygen`
-
 więcej: https://wiki.archlinux.org/index.php/SSH_keys
-
 `scp ~/.ssh/id_rsa.pub username@ipadress:~/.ssh/id_rsa.pub`
 `ssh-add`
