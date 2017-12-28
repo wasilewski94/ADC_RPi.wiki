@@ -36,9 +36,11 @@ wpisujemy na raspberry:
 `sudo rm /etc/ssh/ssh_host_* && sudo dpkg-reconfigure openssh-server`
 więcej: https://www.raspberrypi.org/forums/viewtopic.php?t=15814
 
-generowanie klucza ssh:
+Generowanie klucza ssh:
+
 `ssh-keygen`
 
 więcej: https://wiki.archlinux.org/index.php/SSH_keys
+
 `scp ~/.ssh/id_rsa.pub username@ipadress:~/.ssh/id_rsa.pub`
 `ssh-add`
