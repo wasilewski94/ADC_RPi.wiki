@@ -29,3 +29,10 @@ file operations.
 
 Robienie branchy w projekcie nan github'ie:
 https://git-scm.com/book/pl/v1/Ga%C5%82%C4%99zie-Gita-Czym-jest-ga%C5%82%C4%85%C5%BA
+
+Gdy nie działa ssh i pokazuje się connectiom reset lub connection closed by <pi ip adress>
+wpisujemy na raspberry:
+
+`sudo rm /etc/ssh/ssh_host_* && sudo dpkg-reconfigure openssh-server`
+
+więcej: https://www.raspberrypi.org/forums/viewtopic.php?t=15814
