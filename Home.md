@@ -22,11 +22,9 @@ Połączenie przez ssh: -przy starcie qemu -redir tcp:2222::22 -przy połączeni
 Aby zapewnić połączenie RPi z Internetem: https://raspberrypi.stackexchange.com/questions/12578/virtual-raspbian-on-qemu-unable-to-connect-to-the-internet
 
 Aby łączyć się za pomoca ssh bez wpisywania hasła musimy wygenerować klucz przy pomocy 
-
 `ssh-keygen -C "$(whoami)@$(hostname)-$(date -I)"` 
 
 i skopiować go na rpi:
-
 `ssh-copy-id pi@10.42.0.95`
 
 więcej: https://wiki.archlinux.org/index.php/SSH_keys
