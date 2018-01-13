@@ -26,6 +26,8 @@ Aby łączyć się za pomoca ssh bez wpisywania hasła musimy wygenerować klucz
 
 i skopiować go na rpi:
 `ssh-copy-id pi@10.42.0.95`
+Jeśli dalej prosi o hasło to:
+`ssh-add` po stronie hosta
 
 więcej: https://wiki.archlinux.org/index.php/SSH_keys
 
